@@ -1,9 +1,9 @@
 # Release Information
 
 - **Version**: 1.0.0
-- **Certified**: 1.0.0
+- **Certified**: Yes
 - **Publisher**: Fortinet
-- **Compatible Version**: FortiSOC TBD and later
+- **Compatible Version**: FortiSOC 26.4.1 and later
 
 # Overview
 
